@@ -1,0 +1,51 @@
+vehicle_id,vehicle_type,capacity_kg,fuel_efficiency_km_per_liter,current_location,status,vehicle_age_years,co2_emissions_kg_per_km
+VEH001,Truck,5212,6.11,Kolkata,Available,1,0.26
+VEH002,Refrigerated Unit,4352,5.61,Bangalore,In Transit,7,0.396
+VEH003,Express Bike,36,40.1,Chennai,Available,5,0.064
+VEH004,Truck,4655,6.91,Kolkata,In Transit,1,0.339
+VEH005,Van,1055,8.38,Mumbai,Maintenance,6,0.218
+VEH006,Truck,5203,6.02,Mumbai,Available,5,0.285
+VEH007,Express Bike,34,36.66,Mumbai,Available,3,0.073
+VEH008,Van,1218,11.47,Mumbai,Available,7,0.169
+VEH009,Truck,4925,4.53,Bangalore,In Transit,11,0.258
+VEH010,Truck,3619,6.08,Chennai,Available,10,0.307
+VEH011,Refrigerated Unit,3274,7.51,Delhi,Maintenance,9,0.354
+VEH012,Van,1456,11.78,Bangalore,In Transit,9,0.25
+VEH013,Refrigerated Unit,3939,7.05,Bangalore,Available,9,0.367
+VEH014,Express Bike,37,37.46,Delhi,Available,2,0.067
+VEH015,Van,833,10.47,Delhi,In Transit,3,0.208
+VEH016,Van,1141,11.48,Mumbai,In Transit,7,0.159
+VEH017,Express Bike,28,38.56,Bangalore,Available,5,0.098
+VEH018,Van,1010,8.12,Kolkata,Available,2,0.213
+VEH019,Refrigerated Unit,3316,7.79,Delhi,In Transit,3,0.413
+VEH020,Truck,4043,6.07,Delhi,Available,10,0.276
+VEH021,Van,781,10.71,Chennai,Maintenance,6,0.191
+VEH022,Refrigerated Unit,4844,5.65,Kolkata,Available,7,0.363
+VEH023,Truck,4058,5.98,Kolkata,Available,9,0.373
+VEH024,Truck,7293,5.18,Delhi,In Transit,1,0.25
+VEH025,Truck,5532,5.95,Mumbai,Available,11,0.295
+VEH026,Truck,6828,4.32,Chennai,Available,7,0.397
+VEH027,Van,558,10.63,Kolkata,Available,8,0.197
+VEH028,Truck,4008,7.0,Delhi,Available,3,0.307
+VEH029,Express Bike,38,30.72,Kolkata,In Transit,4,0.056
+VEH030,Van,705,11.91,Chennai,Available,10,0.247
+VEH031,Truck,4035,5.22,Chennai,Available,6,0.253
+VEH032,Van,989,11.48,Bangalore,In Transit,10,0.224
+VEH033,Refrigerated Unit,2275,7.35,Delhi,In Transit,7,0.415
+VEH034,Van,1192,10.27,Chennai,Available,4,0.174
+VEH035,Express Bike,37,41.08,Bangalore,Available,8,0.084
+VEH036,Truck,4239,6.64,Bangalore,Maintenance,5,0.264
+VEH037,Van,750,9.62,Kolkata,In Transit,1,0.176
+VEH038,Van,1310,9.31,Kolkata,Available,4,0.229
+VEH039,Van,625,10.67,Bangalore,Available,3,0.236
+VEH040,Truck,7065,6.42,Kolkata,Available,9,0.341
+VEH041,Van,716,11.05,Chennai,In Transit,8,0.201
+VEH042,Refrigerated Unit,3208,7.39,Mumbai,In Transit,1,0.324
+VEH043,Truck,6249,5.31,Chennai,In Transit,11,0.259
+VEH044,Van,1418,11.27,Bangalore,In Transit,6,0.162
+VEH045,Truck,6923,4.36,Bangalore,In Transit,9,0.284
+VEH046,Refrigerated Unit,4198,6.63,Chennai,Available,7,0.351
+VEH047,Van,883,8.02,Kolkata,Available,4,0.188
+VEH048,Van,1137,9.3,Kolkata,Available,1,0.185
+VEH049,Van,1312,9.47,Bangalore,Available,2,0.174
+VEH050,Refrigerated Unit,2307,6.19,Delhi,In Transit,5,0.376

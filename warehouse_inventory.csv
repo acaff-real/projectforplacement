@@ -1,0 +1,36 @@
+warehouse_name,product_category,stock_level_units,reorder_level_units,storage_cost_per_unit_inr,last_restocked_date
+Mumbai Warehouse,Electronics,3004,231,31.15,2024-03-04
+Mumbai Warehouse,Fashion,1778,153,71.99,2024-08-01
+Mumbai Warehouse,Food & Beverage,3925,480,48.03,2024-05-21
+Mumbai Warehouse,Healthcare,3605,453,70.11,2024-02-28
+Mumbai Warehouse,Industrial goods,306,317,48.21,2024-01-20
+Mumbai Warehouse,Books,2790,205,51.41,2024-04-03
+Mumbai Warehouse,Home Goods,4208,371,59.4,2024-08-17
+Delhi Warehouse,Electronics,3975,487,60.4,2024-10-25
+Delhi Warehouse,Fashion,3321,197,8.02,2024-10-22
+Delhi Warehouse,Food & Beverage,4835,389,88.69,2024-05-23
+Delhi Warehouse,Healthcare,1041,367,61.69,2024-02-14
+Delhi Warehouse,Industrial goods,1054,288,69.93,2024-06-03
+Delhi Warehouse,Books,3427,122,99.74,2024-07-30
+Delhi Warehouse,Home Goods,1928,283,70.67,2024-08-10
+Bangalore Warehouse,Electronics,1330,144,78.71,2024-10-02
+Bangalore Warehouse,Fashion,3956,113,89.73,2024-01-11
+Bangalore Warehouse,Food & Beverage,1194,413,20.97,2024-09-07
+Bangalore Warehouse,Healthcare,2423,99,30.51,2024-02-21
+Bangalore Warehouse,Industrial goods,4978,133,97.44,2024-05-05
+Bangalore Warehouse,Books,2140,345,15.87,2024-08-23
+Bangalore Warehouse,Home Goods,2203,456,80.84,2024-04-19
+Chennai Warehouse,Electronics,291,441,25.87,2024-02-25
+Chennai Warehouse,Fashion,1183,187,29.36,2024-02-18
+Chennai Warehouse,Food & Beverage,736,62,10.94,2024-04-10
+Chennai Warehouse,Healthcare,3965,135,90.33,2024-06-14
+Chennai Warehouse,Industrial goods,2530,393,19.72,2024-10-04
+Chennai Warehouse,Books,3813,80,33.73,2024-04-05
+Chennai Warehouse,Home Goods,2600,241,60.17,2024-05-07
+Kolkata Warehouse,Electronics,2043,404,5.3,2024-05-24
+Kolkata Warehouse,Fashion,3236,296,98.5,2024-04-15
+Kolkata Warehouse,Food & Beverage,325,314,23.12,2024-03-29
+Kolkata Warehouse,Healthcare,787,67,68.39,2024-04-15
+Kolkata Warehouse,Industrial goods,1394,368,17.0,2024-01-13
+Kolkata Warehouse,Books,2996,81,89.5,2024-05-27
+Kolkata Warehouse,Home Goods,3902,131,49.73,2024-07-19

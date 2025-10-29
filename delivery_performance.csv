@@ -1,0 +1,151 @@
+order_id,carrier_type,promised_delivery_hours,actual_delivery_hours,delivery_status,quality_issue,customer_rating,delivery_cost_inr
+ORD0153,Own Fleet,166,150,On Time,None,5,931.18
+ORD0194,Own Fleet,22,28,Delayed,None,2,1477.61
+ORD0168,Partner Carrier C,20,16,On Time,None,4,305.73
+ORD0140,Partner Carrier B,92,114,Delayed,Damaged,2,2999.64
+ORD0191,Own Fleet,80,74,On Time,None,4,4242.71
+ORD0061,Own Fleet,12,9,On Time,None,4,2835.11
+ORD0069,Own Fleet,53,66,Delayed,None,2,1252.52
+ORD0037,Partner Carrier B,51,43,On Time,None,5,361.61
+ORD0070,Partner Carrier C,15,16,Slightly Delayed,None,4,1230.21
+ORD0105,Own Fleet,95,94,On Time,None,5,2197.38
+ORD0003,Own Fleet,22,28,Delayed,None,3,3846.13
+ORD0135,Own Fleet,62,60,On Time,None,4,1101.65
+ORD0059,Partner Carrier D,53,50,On Time,None,4,3655.0
+ORD0090,Own Fleet,23,24,Slightly Delayed,None,4,4361.28
+ORD0132,Partner Carrier C,58,54,On Time,Incomplete,1,2378.94
+ORD0118,Partner Carrier B,86,73,On Time,None,5,4142.87
+ORD0145,Own Fleet,20,26,Delayed,None,2,2862.36
+ORD0030,Own Fleet,209,271,Delayed,None,2,3258.04
+ORD0119,Own Fleet,135,110,On Time,None,4,2726.14
+ORD0047,Partner Carrier B,52,44,On Time,None,5,2423.23
+ORD0142,Partner Carrier C,57,54,On Time,None,4,1326.34
+ORD0075,Partner Carrier B,169,150,On Time,Damaged,1,1655.33
+ORD0019,Partner Carrier A,122,99,On Time,None,5,1591.86
+ORD0046,Own Fleet,60,50,On Time,None,5,2903.79
+ORD0024,Partner Carrier D,226,185,On Time,None,4,775.78
+ORD0023,Partner Carrier C,77,73,On Time,None,4,4600.6
+ORD0076,Own Fleet,237,204,On Time,None,4,3659.14
+ORD0015,Partner Carrier D,92,77,On Time,None,4,2126.94
+ORD0044,Partner Carrier B,53,68,Delayed,Damaged,1,961.4
+ORD0094,Partner Carrier B,64,58,On Time,None,5,4433.56
+ORD0022,Partner Carrier C,92,84,On Time,None,5,4154.13
+ORD0123,Partner Carrier C,66,64,On Time,None,4,3664.26
+ORD0008,Partner Carrier B,21,18,On Time,Damaged,1,1503.43
+ORD0176,Own Fleet,82,66,On Time,None,5,2131.74
+ORD0109,Own Fleet,165,156,On Time,None,4,693.19
+ORD0057,Partner Carrier D,73,86,Delayed,None,2,1107.39
+ORD0146,Own Fleet,14,20,Delayed,None,2,3958.48
+ORD0159,Own Fleet,16,17,Slightly Delayed,None,4,3632.19
+ORD0051,Partner Carrier A,212,183,On Time,None,4,3048.73
+ORD0114,Partner Carrier A,84,106,Delayed,None,3,4499.49
+ORD0001,Partner Carrier B,15,14,On Time,Damaged,1,2999.68
+ORD0088,Partner Carrier D,68,67,On Time,None,4,2441.45
+ORD0113,Own Fleet,57,76,Delayed,None,2,1833.78
+ORD0100,Own Fleet,183,171,On Time,None,5,4714.15
+ORD0182,Own Fleet,124,99,On Time,None,5,597.03
+ORD0155,Partner Carrier D,219,250,Delayed,None,3,4668.26
+ORD0185,Partner Carrier B,189,187,On Time,None,5,4168.23
+ORD0074,Own Fleet,73,62,On Time,None,4,823.66
+ORD0184,Partner Carrier C,51,56,Slightly Delayed,None,5,2911.92
+ORD0178,Partner Carrier D,86,128,Delayed,None,2,4359.43
+ORD0077,Partner Carrier C,158,212,Delayed,None,2,2944.68
+ORD0029,Partner Carrier D,233,198,On Time,Wrong Item,2,4554.56
+ORD0041,Own Fleet,82,118,Delayed,None,3,4726.32
+ORD0199,Partner Carrier C,120,101,On Time,None,5,2227.45
+ORD0187,Partner Carrier A,19,15,On Time,None,5,2011.11
+ORD0018,Partner Carrier C,20,17,On Time,None,5,4694.34
+ORD0048,Partner Carrier C,83,114,Delayed,None,2,3440.67
+ORD0064,Partner Carrier C,17,15,On Time,None,5,756.91
+ORD0152,Partner Carrier B,88,80,On Time,None,5,403.0
+ORD0102,Own Fleet,173,166,On Time,None,5,2910.22
+ORD0026,Partner Carrier A,165,192,Delayed,None,2,4664.82
+ORD0072,Partner Carrier D,179,169,On Time,None,5,4252.39
+ORD0084,Partner Carrier D,227,195,On Time,None,4,3444.07
+ORD0104,Own Fleet,179,167,On Time,None,5,867.76
+ORD0106,Own Fleet,176,163,On Time,None,5,1420.31
+ORD0138,Own Fleet,150,162,Slightly Delayed,None,4,4402.45
+ORD0121,Partner Carrier C,67,58,On Time,None,5,1077.47
+ORD0197,Partner Carrier C,71,81,Delayed,Incomplete,1,1536.51
+ORD0139,Own Fleet,208,169,On Time,None,4,822.08
+ORD0148,Partner Carrier A,155,191,Delayed,Incomplete,1,3445.32
+ORD0045,Partner Carrier C,68,99,Delayed,None,3,4731.12
+ORD0053,Partner Carrier C,19,18,On Time,None,5,1491.05
+ORD0013,Partner Carrier A,91,89,On Time,None,5,2481.95
+ORD0156,Partner Carrier B,89,86,On Time,None,4,3244.83
+ORD0085,Partner Carrier A,17,14,On Time,Damaged,2,4997.44
+ORD0039,Own Fleet,211,184,On Time,None,4,703.08
+ORD0058,Partner Carrier B,126,110,On Time,None,5,2593.14
+ORD0124,Partner Carrier B,14,12,On Time,None,4,2048.58
+ORD0081,Partner Carrier D,174,220,Delayed,None,2,4355.94
+ORD0147,Partner Carrier B,75,66,On Time,None,4,2484.65
+ORD0111,Partner Carrier C,61,60,On Time,None,5,732.69
+ORD0167,Own Fleet,239,225,On Time,None,4,3245.24
+ORD0122,Partner Carrier A,57,81,Delayed,None,2,3899.75
+ORD0195,Own Fleet,63,60,On Time,None,4,213.83
+ORD0127,Own Fleet,63,83,Delayed,None,2,4322.99
+ORD0071,Partner Carrier C,17,15,On Time,None,4,1092.91
+ORD0157,Partner Carrier D,78,72,On Time,Incomplete,1,2849.93
+ORD0189,Own Fleet,225,189,On Time,None,5,2195.83
+ORD0027,Partner Carrier A,208,169,On Time,None,5,3654.34
+ORD0107,Partner Carrier C,17,13,On Time,None,4,1981.58
+ORD0108,Own Fleet,91,77,On Time,None,5,4374.86
+ORD0098,Partner Carrier B,192,208,Slightly Delayed,None,5,3706.38
+ORD0063,Partner Carrier C,92,87,On Time,Incomplete,1,3309.02
+ORD0120,Partner Carrier B,219,178,On Time,None,4,4021.95
+ORD0038,Own Fleet,19,27,Delayed,Incomplete,1,3819.31
+ORD0036,Own Fleet,226,196,On Time,None,5,372.51
+ORD0112,Partner Carrier C,67,89,Delayed,None,2,2094.72
+ORD0133,Partner Carrier B,65,62,On Time,None,5,4667.88
+ORD0052,Own Fleet,226,200,On Time,None,4,803.48
+ORD0017,Partner Carrier C,68,65,On Time,None,5,3738.06
+ORD0040,Own Fleet,15,13,On Time,None,4,4878.04
+ORD0103,Partner Carrier C,13,10,On Time,None,4,450.55
+ORD0004,Own Fleet,80,75,On Time,None,5,3474.53
+ORD0097,Partner Carrier D,74,59,On Time,None,5,2447.14
+ORD0016,Own Fleet,126,135,Slightly Delayed,None,5,2980.04
+ORD0196,Own Fleet,53,56,Slightly Delayed,None,5,609.64
+ORD0174,Own Fleet,62,50,On Time,None,5,406.43
+ORD0062,Own Fleet,201,253,Delayed,None,3,3400.96
+ORD0028,Partner Carrier D,79,68,On Time,None,4,4151.89
+ORD0116,Partner Carrier D,239,199,On Time,None,5,3953.67
+ORD0021,Own Fleet,194,242,Delayed,None,2,2810.27
+ORD0099,Partner Carrier A,15,20,Delayed,Incomplete,1,679.36
+ORD0009,Partner Carrier C,207,171,On Time,None,5,3502.61
+ORD0126,Partner Carrier D,62,59,On Time,None,4,1361.07
+ORD0087,Partner Carrier B,18,21,Delayed,None,3,4573.13
+ORD0172,Own Fleet,68,60,On Time,None,5,4223.67
+ORD0144,Partner Carrier A,161,188,Delayed,None,2,3605.04
+ORD0056,Partner Carrier B,73,71,On Time,None,4,4754.46
+ORD0129,Own Fleet,227,183,On Time,None,5,350.82
+ORD0050,Partner Carrier B,239,234,On Time,None,5,3733.76
+ORD0011,Own Fleet,20,17,On Time,None,4,1785.17
+ORD0002,Partner Carrier C,16,14,On Time,None,4,4549.12
+ORD0089,Own Fleet,21,18,On Time,None,4,1480.04
+ORD0165,Partner Carrier B,140,125,On Time,Damaged,1,3679.31
+ORD0034,Partner Carrier A,201,182,On Time,None,5,4412.71
+ORD0083,Partner Carrier B,52,55,Slightly Delayed,Damaged,2,399.95
+ORD0005,Own Fleet,14,20,Delayed,None,3,2108.71
+ORD0115,Partner Carrier B,70,62,On Time,None,5,3859.08
+ORD0137,Partner Carrier B,209,176,On Time,None,4,2383.61
+ORD0192,Partner Carrier B,16,12,On Time,None,4,1482.81
+ORD0183,Partner Carrier B,71,68,On Time,None,5,1255.07
+ORD0043,Partner Carrier B,168,161,On Time,None,5,831.29
+ORD0093,Partner Carrier C,66,64,On Time,None,5,4314.22
+ORD0188,Own Fleet,14,11,On Time,None,5,2961.71
+ORD0164,Partner Carrier C,72,58,On Time,None,5,566.65
+ORD0078,Partner Carrier A,204,201,On Time,None,5,2036.39
+ORD0031,Own Fleet,23,20,On Time,None,5,1965.12
+ORD0092,Own Fleet,88,85,On Time,None,5,1072.35
+ORD0096,Own Fleet,80,68,On Time,Wrong Item,2,2290.44
+ORD0128,Partner Carrier C,13,11,On Time,Wrong Item,1,1794.08
+ORD0032,Partner Carrier C,236,233,On Time,None,5,1840.66
+ORD0186,Partner Carrier C,51,49,On Time,None,4,3747.33
+ORD0068,Partner Carrier A,225,212,On Time,None,4,1271.66
+ORD0079,Partner Carrier A,54,57,Slightly Delayed,None,5,3280.93
+ORD0170,Own Fleet,17,19,Delayed,None,3,2939.12
+ORD0136,Own Fleet,18,17,On Time,None,4,2926.84
+ORD0117,Partner Carrier A,12,9,On Time,None,4,3382.44
+ORD0141,Own Fleet,64,58,On Time,None,5,2832.23
+ORD0161,Own Fleet,143,176,Delayed,None,2,4420.42
+ORD0177,Partner Carrier B,13,12,On Time,None,5,3442.78

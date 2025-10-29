@@ -1,0 +1,84 @@
+order_id,customer_rating,feedback_text,recommendation_score_1_10,issue_category,feedback_date
+ORD0078,5,Great service! Package arrived on time and in perfect condition.,8,None,2024-05-27
+ORD0126,4,Very satisfied with the delivery. Professional and quick.,8,None,2024-07-31
+ORD0071,4,Product arrived safely. Good communication throughout.,8,None,2024-07-19
+ORD0191,4,Very satisfied with the delivery. Professional and quick.,9,None,2024-07-27
+ORD0069,2,Package was mishandled. Not satisfied at all.,1,Delivery Time,2024-08-29
+ORD0062,3,Service was average. Room for improvement.,6,Delivery Time,2024-08-05
+ORD0016,5,Great service! Package arrived on time and in perfect condition.,8,None,2024-11-08
+ORD0026,2,Terrible delivery experience. No updates provided.,3,Delivery Time,2024-07-12
+ORD0176,5,Excellent packaging and timely delivery. Highly recommended!,8,None,2024-06-01
+ORD0114,3,Met expectations. Could be better.,7,Delivery Time,2024-09-21
+ORD0117,4,Very satisfied with the delivery. Professional and quick.,10,None,2024-09-07
+ORD0197,1,Terrible delivery experience. No updates provided.,3,Product Quality,2024-07-21
+ORD0108,5,Impressed with the tracking system and delivery speed.,10,None,2024-07-30
+ORD0008,1,Package was delayed significantly. Very disappointed.,2,Product Quality,2024-05-28
+ORD0164,5,Excellent packaging and timely delivery. Highly recommended!,9,None,2024-05-18
+ORD0167,4,Impressed with the tracking system and delivery speed.,9,None,2024-04-02
+ORD0023,4,Product arrived safely. Good communication throughout.,10,None,2024-02-27
+ORD0109,4,Impressed with the tracking system and delivery speed.,9,None,2024-02-03
+ORD0076,4,Very satisfied with the delivery. Professional and quick.,8,None,2024-01-14
+ORD0011,4,Excellent packaging and timely delivery. Highly recommended!,9,None,2024-04-14
+ORD0138,4,Product arrived safely. Good communication throughout.,9,None,2024-03-13
+ORD0196,5,Great service! Package arrived on time and in perfect condition.,8,None,2024-05-17
+ORD0003,3,Delivery was acceptable. Had minor issues but resolved.,7,Delivery Time,2024-05-12
+ORD0017,5,Impressed with the tracking system and delivery speed.,9,None,2024-07-24
+ORD0135,4,Excellent packaging and timely delivery. Highly recommended!,9,None,2024-11-04
+ORD0178,2,Delayed delivery and poor customer service.,3,Delivery Time,2024-03-12
+ORD0116,5,Excellent packaging and timely delivery. Highly recommended!,8,None,2024-04-26
+ORD0157,1,Product arrived damaged. Poor packaging.,2,Product Quality,2024-05-01
+ORD0165,1,Package was delayed significantly. Very disappointed.,3,Product Quality,2024-04-20
+ORD0081,2,Delayed delivery and poor customer service.,4,Delivery Time,2024-03-28
+ORD0102,5,Very satisfied with the delivery. Professional and quick.,9,None,2024-05-27
+ORD0085,2,Delayed delivery and poor customer service.,3,Product Quality,2024-09-07
+ORD0096,2,Package was delayed significantly. Very disappointed.,3,Product Quality,2024-04-20
+ORD0148,1,Delayed delivery and poor customer service.,3,Product Quality,2024-10-04
+ORD0189,5,Product arrived safely. Good communication throughout.,8,None,2024-10-27
+ORD0040,4,Very satisfied with the delivery. Professional and quick.,10,None,2024-09-19
+ORD0070,4,Very satisfied with the delivery. Professional and quick.,9,None,2024-10-04
+ORD0156,4,Very satisfied with the delivery. Professional and quick.,8,None,2024-06-25
+ORD0119,4,Very satisfied with the delivery. Professional and quick.,9,None,2024-09-14
+ORD0018,5,Excellent packaging and timely delivery. Highly recommended!,10,None,2024-10-13
+ORD0100,5,Product arrived safely. Good communication throughout.,10,None,2024-09-04
+ORD0185,5,Very satisfied with the delivery. Professional and quick.,10,None,2024-07-22
+ORD0142,4,Great service! Package arrived on time and in perfect condition.,10,None,2024-07-26
+ORD0113,2,Terrible delivery experience. No updates provided.,4,Delivery Time,2024-09-04
+ORD0077,2,Package was delayed significantly. Very disappointed.,1,Delivery Time,2024-05-18
+ORD0141,5,Impressed with the tracking system and delivery speed.,9,None,2024-08-25
+ORD0002,4,Very satisfied with the delivery. Professional and quick.,10,None,2024-10-15
+ORD0129,5,Very satisfied with the delivery. Professional and quick.,10,None,2024-10-28
+ORD0044,1,Delayed delivery and poor customer service.,3,Product Quality,2024-10-09
+ORD0004,5,Great service! Package arrived on time and in perfect condition.,9,None,2024-03-24
+ORD0106,5,Great service! Package arrived on time and in perfect condition.,9,None,2024-09-30
+ORD0104,5,Excellent packaging and timely delivery. Highly recommended!,9,None,2024-01-31
+ORD0094,5,Product arrived safely. Good communication throughout.,8,None,2024-08-20
+ORD0013,5,Impressed with the tracking system and delivery speed.,8,None,2024-05-31
+ORD0136,4,Impressed with the tracking system and delivery speed.,9,None,2024-02-22
+ORD0097,5,Product arrived safely. Good communication throughout.,9,None,2024-07-18
+ORD0194,2,Package was mishandled. Not satisfied at all.,1,Delivery Time,2024-04-13
+ORD0187,5,Impressed with the tracking system and delivery speed.,9,None,2024-09-21
+ORD0118,5,Product arrived safely. Good communication throughout.,10,None,2024-08-27
+ORD0137,4,Very satisfied with the delivery. Professional and quick.,9,None,2024-05-13
+ORD0144,2,Delayed delivery and poor customer service.,3,Delivery Time,2024-10-30
+ORD0009,5,Great service! Package arrived on time and in perfect condition.,8,None,2024-08-29
+ORD0146,2,Package was delayed significantly. Very disappointed.,2,Delivery Time,2024-05-24
+ORD0183,5,Product arrived safely. Good communication throughout.,9,None,2024-09-09
+ORD0122,2,Package was delayed significantly. Very disappointed.,3,Delivery Time,2024-02-17
+ORD0056,4,Impressed with the tracking system and delivery speed.,10,None,2024-06-19
+ORD0021,2,Delayed delivery and poor customer service.,3,Delivery Time,2024-10-03
+ORD0037,5,Very satisfied with the delivery. Professional and quick.,8,None,2024-10-10
+ORD0155,3,Delivery was acceptable. Had minor issues but resolved.,7,Delivery Time,2024-06-10
+ORD0019,5,Excellent packaging and timely delivery. Highly recommended!,9,None,2024-07-01
+ORD0064,5,Very satisfied with the delivery. Professional and quick.,8,None,2024-08-22
+ORD0046,5,Impressed with the tracking system and delivery speed.,8,None,2024-08-01
+ORD0145,2,Terrible delivery experience. No updates provided.,1,Delivery Time,2024-05-21
+ORD0132,1,Package was mishandled. Not satisfied at all.,2,Product Quality,2024-03-14
+ORD0153,5,Product arrived safely. Good communication throughout.,8,None,2024-09-08
+ORD0057,2,Package was mishandled. Not satisfied at all.,4,Delivery Time,2024-08-07
+ORD0093,5,Excellent packaging and timely delivery. Highly recommended!,8,None,2024-03-19
+ORD0115,5,Product arrived safely. Good communication throughout.,8,None,2024-03-03
+ORD0047,5,Great service! Package arrived on time and in perfect condition.,10,None,2024-04-06
+ORD0112,2,Product arrived damaged. Poor packaging.,1,Delivery Time,2024-03-30
+ORD0088,4,Impressed with the tracking system and delivery speed.,10,None,2024-06-02
+ORD0182,5,Excellent packaging and timely delivery. Highly recommended!,10,None,2024-08-08
+ORD0059,4,Very satisfied with the delivery. Professional and quick.,8,None,2024-10-12

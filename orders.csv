@@ -1,0 +1,201 @@
+order_id,order_date,customer_segment,priority,category,order_value,origin,destination,special_handling
+ORD0001,2024-04-12,SMB,Express,Books,41132.64,Jaipur,Hyderabad,Fragile
+ORD0002,2024-09-27,Enterprise,Express,Electronics,36063.63,Kolkata,Ahmedabad,Temperature Controlled
+ORD0003,2024-04-16,SMB,Express,Home Goods,26984.32,Bangalore,Jaipur,None
+ORD0004,2024-03-12,Enterprise,Standard,Healthcare,24092.66,Bangalore,Delhi,Temperature Controlled
+ORD0005,2024-07-07,SMB,Express,Books,42009.84,Mumbai,Jaipur,Temperature Controlled
+ORD0006,2024-01-21,Enterprise,Standard,Home Goods,10651.34,Nagpur,Ahmedabad,None
+ORD0007,2024-04-12,SMB,Economy,Fashion,48415.71,Ahmedabad,Surat,Temperature Controlled
+ORD0008,2024-05-01,SMB,Express,Food & Beverage,35692.15,Delhi,Lucknow,None
+ORD0009,2024-08-02,Individual,Economy,Electronics,10375.59,Bangalore,Jaipur,None
+ORD0010,2024-03-28,Enterprise,Standard,Industrial goods,36944.24,Ahmedabad,Lucknow,Fragile
+ORD0011,2024-04-09,SMB,Express,Industrial goods,26727.08,Ahmedabad,Lucknow,None
+ORD0012,2024-05-31,Enterprise,Standard,Healthcare,35507.89,Surat,Pune,Temperature Controlled
+ORD0013,2024-05-10,Individual,Standard,Fashion,38505.09,Chennai,Mumbai,Temperature Controlled
+ORD0014,2024-05-29,Individual,Economy,Electronics,4820.86,Chennai,Pune,None
+ORD0015,2024-09-14,Enterprise,Standard,Fashion,25552.15,Kolkata,Lucknow,None
+ORD0016,2024-10-20,SMB,Economy,Electronics,46634.71,Hyderabad,Kolkata,None
+ORD0017,2024-07-10,Individual,Standard,Healthcare,16371.79,Kolkata,Hyderabad,Fragile
+ORD0018,2024-10-03,SMB,Express,Healthcare,29897.21,Pune,Lucknow,Express Handling
+ORD0019,2024-06-09,SMB,Economy,Industrial goods,18776.91,Delhi,Pune,Fragile
+ORD0020,2024-01-22,Enterprise,Economy,Fashion,22986.26,Pune,Kolkata,None
+ORD0021,2024-09-09,Enterprise,Economy,Books,27655.85,Lucknow,Pune,Fragile
+ORD0022,2024-08-23,Individual,Standard,Industrial goods,27671.64,Pune,Jaipur,None
+ORD0023,2024-02-18,Individual,Standard,Fashion,10485.66,Mumbai,Bangalore,Temperature Controlled
+ORD0024,2024-02-28,SMB,Economy,Industrial goods,34386.29,Pune,Ahmedabad,None
+ORD0025,2024-06-18,SMB,Standard,Books,4849.47,Kolkata,Delhi,Temperature Controlled
+ORD0026,2024-07-06,SMB,Economy,Food & Beverage,7371.83,Bangalore,Surat,None
+ORD0027,2024-09-27,Individual,Economy,Food & Beverage,634.19,Bangalore,Pune,Express Handling
+ORD0028,2024-07-08,Individual,Standard,Food & Beverage,6276.46,Chennai,Delhi,None
+ORD0029,2024-06-23,Individual,Economy,Food & Beverage,23921.73,Nagpur,Chennai,Fragile
+ORD0030,2024-02-20,Individual,Economy,Home Goods,30502.04,Delhi,Pune,Hazardous
+ORD0031,2024-02-24,SMB,Express,Electronics,39817.33,Delhi,Bangalore,None
+ORD0032,2024-08-31,Enterprise,Economy,Home Goods,5781.61,Mumbai,Delhi,Hazardous
+ORD0033,2024-05-10,Enterprise,Standard,Home Goods,42611.01,Kolkata,Surat,Fragile
+ORD0034,2024-05-14,Individual,Economy,Home Goods,37425.74,Chennai,Lucknow,None
+ORD0035,2024-01-21,SMB,Standard,Food & Beverage,20721.66,Surat,Pune,None
+ORD0036,2024-06-15,Enterprise,Economy,Books,46680.43,Lucknow,Mumbai,Fragile
+ORD0037,2024-09-30,Enterprise,Standard,Healthcare,49551.01,Delhi,Ahmedabad,None
+ORD0038,2024-03-29,SMB,Express,Healthcare,10647.59,Bangalore,Surat,None
+ORD0039,2024-01-14,Enterprise,Economy,Electronics,19271.81,Pune,Nagpur,None
+ORD0040,2024-08-29,Enterprise,Express,Food & Beverage,46359.25,Pune,Nagpur,Fragile
+ORD0041,2024-09-21,SMB,Standard,Food & Beverage,36219.03,Nagpur,Delhi,None
+ORD0042,2024-02-22,SMB,Economy,Food & Beverage,2880.68,Chennai,Bangalore,Temperature Controlled
+ORD0043,2024-04-01,SMB,Economy,Industrial goods,39184.97,Kolkata,Mumbai,Express Handling
+ORD0044,2024-09-20,Enterprise,Standard,Fashion,41483.07,Kolkata,Surat,Express Handling
+ORD0045,2024-02-04,Individual,Standard,Industrial goods,37649.85,Hyderabad,Ahmedabad,Fragile
+ORD0046,2024-07-24,Enterprise,Standard,Fashion,40077.09,Jaipur,Lucknow,None
+ORD0047,2024-03-21,SMB,Standard,Food & Beverage,41344.07,Delhi,Pune,Temperature Controlled
+ORD0048,2024-02-19,Individual,Standard,Food & Beverage,9727.05,Kolkata,Pune,None
+ORD0049,2024-01-02,SMB,Standard,Industrial goods,12166.74,Nagpur,Hyderabad,None
+ORD0050,2024-02-23,Individual,Economy,Industrial goods,31871.05,Bangalore,Pune,None
+ORD0051,2024-04-15,SMB,Economy,Fashion,45439.37,Chennai,Ahmedabad,None
+ORD0052,2024-09-16,SMB,Economy,Healthcare,16151.73,Lucknow,Mumbai,Temperature Controlled
+ORD0053,2024-07-09,Enterprise,Express,Fashion,29621.18,Hyderabad,Chennai,Fragile
+ORD0054,2024-08-05,SMB,Standard,Industrial goods,34307.61,Nagpur,Hyderabad,None
+ORD0055,2024-02-13,Enterprise,Express,Books,22871.46,Ahmedabad,Jaipur,None
+ORD0056,2024-06-10,Enterprise,Standard,Industrial goods,35832.23,Mumbai,Delhi,Express Handling
+ORD0057,2024-07-20,Individual,Standard,Books,45033.54,Lucknow,Mumbai,None
+ORD0058,2024-09-26,SMB,Economy,Electronics,31393.03,Ahmedabad,Lucknow,None
+ORD0059,2024-09-27,Individual,Standard,Industrial goods,27219.16,Surat,Nagpur,None
+ORD0060,2024-08-02,SMB,Express,Electronics,22217.86,Pune,Delhi,Temperature Controlled
+ORD0061,2024-09-08,Individual,Express,Healthcare,29085.57,Mumbai,Pune,Fragile
+ORD0062,2024-07-08,SMB,Economy,Fashion,18090.44,Delhi,Bangalore,None
+ORD0063,2024-10-22,SMB,Standard,Books,19878.36,Bangalore,Lucknow,None
+ORD0064,2024-07-31,SMB,Express,Fashion,26826.95,Mumbai,Delhi,Fragile
+ORD0065,2024-07-26,Enterprise,Express,Electronics,3797.65,Jaipur,Surat,Fragile
+ORD0066,2024-08-24,Individual,Standard,Books,11836.76,Ahmedabad,Pune,None
+ORD0067,2024-02-22,Enterprise,Express,Fashion,27371.04,Delhi,Ahmedabad,Express Handling
+ORD0068,2024-10-06,Enterprise,Economy,Industrial goods,21860.64,Jaipur,Bangalore,None
+ORD0069,2024-08-04,SMB,Standard,Food & Beverage,16974.38,Pune,Surat,None
+ORD0070,2024-09-08,Enterprise,Express,Electronics,36662.18,Jaipur,Pune,Hazardous
+ORD0071,2024-07-06,Individual,Express,Fashion,34839.02,Hyderabad,Chennai,None
+ORD0072,2024-02-10,Individual,Economy,Electronics,8753.17,Hyderabad,Mumbai,Fragile
+ORD0073,2024-06-05,Individual,Standard,Home Goods,43992.14,Surat,Kolkata,None
+ORD0074,2024-01-15,SMB,Standard,Electronics,25023.47,Chennai,Nagpur,None
+ORD0075,2024-03-05,Enterprise,Economy,Books,37202.32,Lucknow,Jaipur,Express Handling
+ORD0076,2024-01-09,Individual,Economy,Home Goods,28870.97,Lucknow,Ahmedabad,None
+ORD0077,2024-05-08,SMB,Economy,Books,49885.78,Delhi,Nagpur,Temperature Controlled
+ORD0078,2024-05-15,Individual,Economy,Food & Beverage,37743.95,Pune,Jaipur,None
+ORD0079,2024-03-03,Individual,Standard,Home Goods,35495.53,Kolkata,Lucknow,None
+ORD0080,2024-05-18,Individual,Express,Industrial goods,39039.31,Surat,Jaipur,None
+ORD0081,2024-03-21,Enterprise,Economy,Electronics,7584.84,Hyderabad,Pune,Fragile
+ORD0082,2024-06-11,SMB,Standard,Fashion,10624.96,Delhi,Chennai,None
+ORD0083,2024-10-15,Individual,Standard,Healthcare,35846.17,Kolkata,Bangalore,Temperature Controlled
+ORD0084,2024-09-17,SMB,Economy,Electronics,24952.08,Lucknow,Mumbai,None
+ORD0085,2024-08-18,Enterprise,Express,Electronics,37854.45,Chennai,Mumbai,Express Handling
+ORD0086,2024-02-10,SMB,Standard,Food & Beverage,5594.34,Jaipur,Bangalore,None
+ORD0087,2024-01-28,Individual,Express,Industrial goods,27055.83,Hyderabad,Ahmedabad,Temperature Controlled
+ORD0088,2024-05-14,SMB,Standard,Healthcare,19251.67,Delhi,Ahmedabad,Temperature Controlled
+ORD0089,2024-07-19,SMB,Express,Home Goods,23121.51,Mumbai,Chennai,Temperature Controlled
+ORD0090,2024-09-24,Enterprise,Express,Home Goods,30395.91,Kolkata,Delhi,Temperature Controlled
+ORD0091,2024-02-02,SMB,Express,Home Goods,25363.27,Jaipur,Kolkata,Temperature Controlled
+ORD0092,2024-02-17,Individual,Standard,Books,27223.1,Hyderabad,Jaipur,Fragile
+ORD0093,2024-03-02,Enterprise,Standard,Books,24574.7,Lucknow,Mumbai,None
+ORD0094,2024-08-03,SMB,Standard,Fashion,20743.28,Nagpur,Kolkata,None
+ORD0095,2024-10-19,Individual,Economy,Healthcare,38708.16,Pune,Jaipur,Hazardous
+ORD0096,2024-04-08,Individual,Standard,Home Goods,1104.05,Kolkata,Mumbai,Fragile
+ORD0097,2024-06-20,SMB,Standard,Books,30122.91,Lucknow,Jaipur,Temperature Controlled
+ORD0098,2024-08-01,Individual,Economy,Fashion,28492.66,Hyderabad,Ahmedabad,None
+ORD0099,2024-02-04,SMB,Express,Industrial goods,35950.86,Kolkata,Chennai,None
+ORD0100,2024-08-14,Enterprise,Economy,Fashion,30151.95,Surat,Nagpur,None
+ORD0101,2024-04-10,Individual,Express,Books,41426.54,Jaipur,Surat,Fragile
+ORD0102,2024-05-10,Individual,Economy,Food & Beverage,47974.2,Hyderabad,Lucknow,None
+ORD0103,2024-09-13,Individual,Express,Food & Beverage,17454.95,Surat,Kolkata,None
+ORD0104,2024-01-05,Individual,Economy,Home Goods,11753.87,Ahmedabad,Kolkata,None
+ORD0105,2024-08-05,SMB,Standard,Food & Beverage,21468.04,Delhi,Surat,None
+ORD0106,2024-09-11,SMB,Economy,Home Goods,14752.52,Nagpur,Mumbai,None
+ORD0107,2024-10-09,Individual,Express,Home Goods,30940.04,Jaipur,Hyderabad,None
+ORD0108,2024-07-25,SMB,Standard,Books,45636.69,Kolkata,Pune,Temperature Controlled
+ORD0109,2024-01-15,Individual,Economy,Food & Beverage,7386.25,Pune,Ahmedabad,None
+ORD0110,2024-02-11,Individual,Standard,Home Goods,5489.33,Lucknow,Ahmedabad,None
+ORD0111,2024-06-27,Individual,Standard,Healthcare,13172.77,Mumbai,Surat,None
+ORD0112,2024-03-03,SMB,Standard,Industrial goods,36441.73,Lucknow,Delhi,None
+ORD0113,2024-08-18,SMB,Standard,Fashion,29851.66,Kolkata,Jaipur,None
+ORD0114,2024-08-28,Enterprise,Standard,Fashion,5559.53,Nagpur,Pune,None
+ORD0115,2024-02-21,SMB,Standard,Books,45978.15,Lucknow,Chennai,Fragile
+ORD0116,2024-04-05,Enterprise,Economy,Food & Beverage,39609.19,Delhi,Chennai,None
+ORD0117,2024-08-09,SMB,Express,Food & Beverage,1639.62,Nagpur,Surat,Fragile
+ORD0118,2024-08-18,SMB,Standard,Home Goods,32742.68,Hyderabad,Ahmedabad,Temperature Controlled
+ORD0119,2024-08-24,Enterprise,Economy,Electronics,38676.71,Surat,Chennai,Temperature Controlled
+ORD0120,2024-05-22,SMB,Economy,Home Goods,19034.55,Mumbai,Hyderabad,None
+ORD0121,2024-06-19,Enterprise,Standard,Industrial goods,3911.62,Bangalore,Kolkata,None
+ORD0122,2024-01-29,Enterprise,Standard,Healthcare,4327.39,Kolkata,Bangalore,None
+ORD0123,2024-02-05,Individual,Standard,Fashion,5660.22,Chennai,Lucknow,None
+ORD0124,2024-01-13,SMB,Express,Home Goods,42101.76,Bangalore,Surat,Express Handling
+ORD0125,2024-06-08,Enterprise,Standard,Electronics,45578.97,Lucknow,Delhi,None
+ORD0126,2024-07-05,SMB,Standard,Electronics,6579.13,Kolkata,Jaipur,None
+ORD0127,2024-08-30,Individual,Standard,Home Goods,12177.35,Surat,Lucknow,Fragile
+ORD0128,2024-03-26,Enterprise,Express,Books,8693.27,Ahmedabad,Jaipur,Fragile
+ORD0129,2024-10-10,SMB,Economy,Fashion,9722.88,Surat,Mumbai,None
+ORD0130,2024-03-06,Enterprise,Economy,Books,41955.79,Chennai,Lucknow,None
+ORD0131,2024-06-18,Enterprise,Standard,Healthcare,16941.25,Mumbai,Bangalore,None
+ORD0132,2024-02-14,SMB,Standard,Electronics,15916.49,Surat,Ahmedabad,None
+ORD0133,2024-03-02,SMB,Standard,Electronics,11756.08,Pune,Hyderabad,None
+ORD0134,2024-05-13,SMB,Economy,Industrial goods,30590.77,Ahmedabad,Kolkata,None
+ORD0135,2024-10-10,Individual,Standard,Healthcare,19275.63,Bangalore,Kolkata,None
+ORD0136,2024-01-28,Individual,Express,Electronics,37340.36,Hyderabad,Surat,None
+ORD0137,2024-04-17,SMB,Economy,Healthcare,10676.2,Delhi,Pune,None
+ORD0138,2024-02-13,SMB,Economy,Fashion,39495.6,Pune,Mumbai,None
+ORD0139,2024-10-12,Individual,Economy,Food & Beverage,30384.22,Ahmedabad,Jaipur,None
+ORD0140,2024-05-07,Enterprise,Standard,Electronics,6156.23,Hyderabad,Bangalore,Fragile
+ORD0141,2024-08-18,SMB,Standard,Industrial goods,21017.98,Hyderabad,Chennai,Temperature Controlled
+ORD0142,2024-07-08,Enterprise,Standard,Fashion,43244.15,Kolkata,Lucknow,None
+ORD0143,2024-08-12,Enterprise,Economy,Home Goods,46186.53,Ahmedabad,Mumbai,None
+ORD0144,2024-10-09,Individual,Economy,Healthcare,23552.16,Mumbai,Surat,None
+ORD0145,2024-04-30,Individual,Express,Home Goods,24301.43,Lucknow,Surat,Fragile
+ORD0146,2024-04-25,SMB,Express,Books,45963.51,Chennai,Bangalore,Fragile
+ORD0147,2024-08-20,SMB,Standard,Fashion,29559.88,Chennai,Delhi,None
+ORD0148,2024-09-15,Enterprise,Economy,Home Goods,2125.91,Bangalore,Delhi,Hazardous
+ORD0149,2024-07-16,Enterprise,Economy,Electronics,45681.1,Bangalore,Mumbai,None
+ORD0150,2024-05-16,Enterprise,Express,Healthcare,12787.21,Chennai,Ahmedabad,None
+ORD0151,2024-06-13,SMB,Standard,Food & Beverage,29092.78,Surat,Bangalore,Fragile
+ORD0152,2024-08-12,Individual,Standard,Fashion,8692.91,Mumbai,Bangalore,Temperature Controlled
+ORD0153,2024-08-21,SMB,Economy,Electronics,2177.02,Surat,Hyderabad,Fragile
+ORD0154,2024-06-20,Enterprise,Economy,Industrial goods,15917.92,Surat,Ahmedabad,Temperature Controlled
+ORD0155,2024-05-31,Individual,Economy,Books,39134.54,Delhi,Jaipur,None
+ORD0156,2024-06-08,Individual,Standard,Healthcare,14240.57,Jaipur,Surat,Temperature Controlled
+ORD0157,2024-04-05,SMB,Standard,Fashion,11394.81,Lucknow,Chennai,None
+ORD0158,2024-08-20,SMB,Standard,Fashion,11027.7,Delhi,Kolkata,Temperature Controlled
+ORD0159,2024-06-28,SMB,Express,Food & Beverage,26001.1,Kolkata,Delhi,None
+ORD0160,2024-04-22,Enterprise,Economy,Food & Beverage,48789.3,Jaipur,Surat,Temperature Controlled
+ORD0161,2024-02-21,SMB,Economy,Industrial goods,23219.95,Jaipur,Kolkata,None
+ORD0162,2024-09-24,Individual,Economy,Books,28086.62,Ahmedabad,Lucknow,Fragile
+ORD0163,2024-10-21,Enterprise,Economy,Industrial goods,43101.28,Mumbai,Bangalore,None
+ORD0164,2024-04-22,Enterprise,Standard,Electronics,26985.95,Mumbai,Surat,Fragile
+ORD0165,2024-04-10,Enterprise,Economy,Electronics,9630.91,Jaipur,Nagpur,None
+ORD0166,2024-04-22,Enterprise,Economy,Industrial goods,15330.0,Surat,Jaipur,None
+ORD0167,2024-03-21,Individual,Economy,Books,15841.88,Ahmedabad,Bangalore,None
+ORD0168,2024-07-05,Individual,Express,Industrial goods,20167.25,Lucknow,Jaipur,None
+ORD0169,2024-04-22,SMB,Standard,Books,21626.05,Jaipur,Delhi,Temperature Controlled
+ORD0170,2024-01-02,Enterprise,Express,Books,40089.21,Pune,Nagpur,None
+ORD0171,2024-05-09,SMB,Economy,Home Goods,17794.66,Bangalore,Lucknow,Express Handling
+ORD0172,2024-08-07,SMB,Standard,Healthcare,23677.48,Bangalore,Jaipur,None
+ORD0173,2024-02-23,Enterprise,Express,Books,31436.31,Delhi,Ahmedabad,None
+ORD0174,2024-08-11,SMB,Standard,Food & Beverage,19197.43,Kolkata,Jaipur,Temperature Controlled
+ORD0175,2024-08-12,SMB,Standard,Books,41909.96,Nagpur,Kolkata,Fragile
+ORD0176,2024-05-05,SMB,Standard,Books,29578.95,Nagpur,Surat,None
+ORD0177,2024-05-09,SMB,Express,Books,15055.21,Bangalore,Surat,None
+ORD0178,2024-02-22,Enterprise,Standard,Home Goods,35845.93,Hyderabad,Delhi,Fragile
+ORD0179,2024-06-20,SMB,Standard,Home Goods,26618.56,Delhi,Ahmedabad,None
+ORD0180,2024-08-05,SMB,Economy,Electronics,26955.57,Nagpur,Chennai,Express Handling
+ORD0181,2024-06-08,SMB,Standard,Home Goods,24313.85,Bangalore,Hyderabad,Express Handling
+ORD0182,2024-07-16,Individual,Economy,Food & Beverage,25102.09,Kolkata,Ahmedabad,Fragile
+ORD0183,2024-09-03,SMB,Standard,Food & Beverage,38385.14,Nagpur,Surat,None
+ORD0184,2024-07-21,Enterprise,Standard,Home Goods,5597.58,Surat,Kolkata,Fragile
+ORD0185,2024-07-02,Enterprise,Economy,Industrial goods,17050.96,Surat,Lucknow,None
+ORD0186,2024-05-02,SMB,Standard,Healthcare,4237.42,Mumbai,Delhi,None
+ORD0187,2024-09-11,Enterprise,Express,Home Goods,37785.69,Mumbai,Hyderabad,None
+ORD0188,2024-10-20,SMB,Express,Books,13978.94,Lucknow,Kolkata,None
+ORD0189,2024-10-06,Individual,Economy,Fashion,44922.81,Jaipur,Nagpur,Temperature Controlled
+ORD0190,2024-04-07,SMB,Standard,Healthcare,26565.63,Pune,Nagpur,Fragile
+ORD0191,2024-07-16,SMB,Standard,Healthcare,40137.11,Mumbai,Kolkata,Fragile
+ORD0192,2024-08-27,SMB,Express,Food & Beverage,48957.11,Nagpur,Mumbai,None
+ORD0193,2024-05-23,SMB,Express,Healthcare,42069.55,Ahmedabad,Delhi,None
+ORD0194,2024-04-06,SMB,Express,Home Goods,43416.19,Bangalore,Ahmedabad,None
+ORD0195,2024-07-19,Individual,Standard,Books,20695.23,Ahmedabad,Bangalore,Express Handling
+ORD0196,2024-05-03,SMB,Standard,Books,27810.27,Kolkata,Lucknow,None
+ORD0197,2024-07-05,Individual,Standard,Electronics,13067.48,Mumbai,Bangalore,Temperature Controlled
+ORD0198,2024-09-15,Individual,Standard,Books,10207.6,Pune,Ahmedabad,None
+ORD0199,2024-05-27,Enterprise,Economy,Books,25522.64,Kolkata,Ahmedabad,None
+ORD0200,2024-09-08,Enterprise,Standard,Food & Beverage,29954.92,Hyderabad,Delhi,Fragile
